@@ -1,0 +1,1 @@
+Senior Software Engineer with 6 years building TypeScript, React, Next.js, PostgreSQL, and REST APIs on AWS. Experience with Docker, CI/CD, automated testing, and performance tuning.

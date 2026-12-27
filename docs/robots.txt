@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://OpenJobLists.github.io/workday-job-application-autofill/sitemap.xml

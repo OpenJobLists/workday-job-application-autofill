@@ -1,0 +1,152 @@
+[
+  {
+    "role_name": "Software Engineer",
+    "department": "Engineering",
+    "key_ats_skills": "System design, TypeScript/Python, CI/CD, APIs, cloud"
+  },
+  {
+    "role_name": "Frontend Engineer",
+    "department": "Engineering",
+    "key_ats_skills": "React, Next.js, TypeScript, CSS, Web Performance, A11y"
+  },
+  {
+    "role_name": "Backend Engineer",
+    "department": "Engineering",
+    "key_ats_skills": "Distributed systems, SQL/Postgres, Go/Node/Java, caching"
+  },
+  {
+    "role_name": "Full-Stack Developer",
+    "department": "Engineering",
+    "key_ats_skills": "End-to-end features, REST/GraphQL, databases, testing"
+  },
+  {
+    "role_name": "DevOps / SRE",
+    "department": "Engineering",
+    "key_ats_skills": "Kubernetes, Terraform, AWS/GCP, observability, CI/CD"
+  },
+  {
+    "role_name": "Data Analyst",
+    "department": "Data",
+    "key_ats_skills": "SQL, Python, Tableau/Looker, A/B testing, dashboards"
+  },
+  {
+    "role_name": "Data Scientist",
+    "department": "Data",
+    "key_ats_skills": "ML modeling, experimentation, Python, statistics, NLP"
+  },
+  {
+    "role_name": "ML Engineer",
+    "department": "AI / Data",
+    "key_ats_skills": "PyTorch, LLMs, RAG, model serving, MLOps"
+  },
+  {
+    "role_name": "Product Manager",
+    "department": "Product",
+    "key_ats_skills": "Roadmaps, PRDs, SQL, metrics, cross-functional launches"
+  },
+  {
+    "role_name": "Product Designer (UX/UI)",
+    "department": "Design",
+    "key_ats_skills": "Figma, design systems, prototyping, user research"
+  },
+  {
+    "role_name": "UX Researcher",
+    "department": "Design",
+    "key_ats_skills": "Usability testing, interviews, synthesis, surveys"
+  },
+  {
+    "role_name": "Account Executive",
+    "department": "Sales",
+    "key_ats_skills": "Quota attainment, MEDDIC, pipeline, enterprise deals"
+  },
+  {
+    "role_name": "SDR / BDR",
+    "department": "Sales",
+    "key_ats_skills": "Outbound prospecting, cold email, Salesforce/HubSpot"
+  },
+  {
+    "role_name": "Customer Success Manager",
+    "department": "Support",
+    "key_ats_skills": "NRR, onboarding, QBRs, churn reduction, SaaS"
+  },
+  {
+    "role_name": "Marketing Manager",
+    "department": "Marketing",
+    "key_ats_skills": "Demand gen, paid media, SEO, lifecycle, attribution"
+  },
+  {
+    "role_name": "SEO Specialist",
+    "department": "Marketing",
+    "key_ats_skills": "Technical SEO, pSEO, GSC, content strategy, links"
+  },
+  {
+    "role_name": "Content Strategist",
+    "department": "Marketing",
+    "key_ats_skills": "Editorial calendar, distribution, conversion copy"
+  },
+  {
+    "role_name": "Financial Analyst",
+    "department": "Finance",
+    "key_ats_skills": "FP&A, Excel modeling, SQL, variance analysis, forecasting"
+  },
+  {
+    "role_name": "Management Consultant",
+    "department": "Consulting",
+    "key_ats_skills": "Case framing, market sizing, executive decks, modeling"
+  },
+  {
+    "role_name": "Project Manager",
+    "department": "Operations",
+    "key_ats_skills": "Agile/Scrum, risk logs, Jira, stakeholder alignment"
+  },
+  {
+    "role_name": "Business Analyst",
+    "department": "Operations",
+    "key_ats_skills": "Process mapping, SQL, requirements, BI reporting"
+  },
+  {
+    "role_name": "HR / People Ops",
+    "department": "HR",
+    "key_ats_skills": "Onboarding, HRIS, Workday, compliance, employee relations"
+  },
+  {
+    "role_name": "Technical Recruiter",
+    "department": "HR",
+    "key_ats_skills": "Sourcing, ATS management, closing senior engineers"
+  },
+  {
+    "role_name": "Cybersecurity Analyst",
+    "department": "Security",
+    "key_ats_skills": "SIEM, IAM, SOC, vulnerability management, compliance"
+  },
+  {
+    "role_name": "QA Engineer",
+    "department": "Engineering",
+    "key_ats_skills": "Playwright/Cypress, API testing, CI regression, bug triage"
+  },
+  {
+    "role_name": "Registered Nurse (RN)",
+    "department": "Healthcare",
+    "key_ats_skills": "Patient care, EHR charting, BLS/ACLS, triage"
+  },
+  {
+    "role_name": "Solutions Architect",
+    "department": "Engineering",
+    "key_ats_skills": "Pre-sales, cloud architecture, enterprise integrations"
+  },
+  {
+    "role_name": "Operations Manager",
+    "department": "Operations",
+    "key_ats_skills": "SOPs, vendor management, KPI tracking, scaling teams"
+  },
+  {
+    "role_name": "Supply Chain Analyst",
+    "department": "Logistics",
+    "key_ats_skills": "Inventory modeling, ERP, demand planning, Excel"
+  },
+  {
+    "role_name": "Graphic Designer",
+    "department": "Design",
+    "key_ats_skills": "Brand identity, Adobe CC, Figma, campaign assets"
+  }
+]

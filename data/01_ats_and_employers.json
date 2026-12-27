@@ -1,0 +1,277 @@
+[
+  {
+    "target_name": "Workday",
+    "target_type": "ATS Platform",
+    "pain_point": "Multi-page work history, education, and EEO steps that break manual copy-paste"
+  },
+  {
+    "target_name": "Greenhouse",
+    "target_type": "ATS Platform",
+    "pain_point": "Custom open-ended questions & resume upload fields"
+  },
+  {
+    "target_name": "Lever",
+    "target_type": "ATS Platform",
+    "pain_point": "Fast forms that still need consistent portfolio links and profiles"
+  },
+  {
+    "target_name": "iCIMS",
+    "target_type": "ATS Platform",
+    "pain_point": "Repetitive account creation and multi-screen personal data entry"
+  },
+  {
+    "target_name": "Taleo",
+    "target_type": "ATS Platform",
+    "pain_point": "Clunky legacy dropdowns and slow page reloads"
+  },
+  {
+    "target_name": "BambooHR",
+    "target_type": "ATS Platform",
+    "pain_point": "SMB application forms with structured contact fields"
+  },
+  {
+    "target_name": "SmartRecruiters",
+    "target_type": "ATS Platform",
+    "pain_point": "Multi-step screening questions and skills lists"
+  },
+  {
+    "target_name": "Ashby",
+    "target_type": "ATS Platform",
+    "pain_point": "Modern startup job boards with custom fields"
+  },
+  {
+    "target_name": "JazzHR",
+    "target_type": "ATS Platform",
+    "pain_point": "Quick forms requiring consistent resume/LinkedIn URLs"
+  },
+  {
+    "target_name": "Rippling ATS",
+    "target_type": "ATS Platform",
+    "pain_point": "Startup hiring portals with repeat personal details"
+  },
+  {
+    "target_name": "ADP Workforce Now",
+    "target_type": "ATS Platform",
+    "pain_point": "Corporate forms with strict date and phone formatting"
+  },
+  {
+    "target_name": "SAP SuccessFactors",
+    "target_type": "ATS Platform",
+    "pain_point": "Enterprise multi-tab applications"
+  },
+  {
+    "target_name": "Jobvite",
+    "target_type": "ATS Platform",
+    "pain_point": "Structured education & job history sections"
+  },
+  {
+    "target_name": "Workable",
+    "target_type": "ATS Platform",
+    "pain_point": "SMB applications with quick screening checkboxes"
+  },
+  {
+    "target_name": "Amazon",
+    "target_type": "Employer (Amazon Jobs)",
+    "pain_point": "High-volume role applications plus leadership principle matching"
+  },
+  {
+    "target_name": "Google",
+    "target_type": "Employer (Google Careers)",
+    "pain_point": "Resume keyword alignment & clean profile entry"
+  },
+  {
+    "target_name": "Microsoft",
+    "target_type": "Employer (Action Center)",
+    "pain_point": "Repeating work history across multiple team applications"
+  },
+  {
+    "target_name": "Meta",
+    "target_type": "Employer (Meta Careers)",
+    "pain_point": "Role-specific ATS score check before submitting"
+  },
+  {
+    "target_name": "Apple",
+    "target_type": "Employer (Apple Jobs)",
+    "pain_point": "Multi-role profile details and cover notes"
+  },
+  {
+    "target_name": "Netflix",
+    "target_type": "Employer (Netflix Jobs)",
+    "pain_point": "Clean concise resume matching for high-bar roles"
+  },
+  {
+    "target_name": "Stripe",
+    "target_type": "Employer (Greenhouse)",
+    "pain_point": "Fast startup-style Greenhouse autofill + ATS match"
+  },
+  {
+    "target_name": "Airbnb",
+    "target_type": "Employer (Greenhouse)",
+    "pain_point": "Custom culture/product questions + resume sync"
+  },
+  {
+    "target_name": "Uber",
+    "target_type": "Employer (Custom ATS)",
+    "pain_point": "Multi-team applications and skills matching"
+  },
+  {
+    "target_name": "Deloitte",
+    "target_type": "Employer (Workday/Custom)",
+    "pain_point": "Long consulting applications with repetitive degree fields"
+  },
+  {
+    "target_name": "PwC",
+    "target_type": "Employer (Workday)",
+    "pain_point": "Multi-step Workday forms across advisory & audit roles"
+  },
+  {
+    "target_name": "EY",
+    "target_type": "Employer (SuccessFactors)",
+    "pain_point": "Enterprise education & certification history"
+  },
+  {
+    "target_name": "KPMG",
+    "target_type": "Employer (Custom ATS)",
+    "pain_point": "Long campus & experienced hire applications"
+  },
+  {
+    "target_name": "McKinsey",
+    "target_type": "Employer (Custom ATS)",
+    "pain_point": "Precision resume & GPA fields"
+  },
+  {
+    "target_name": "BCG",
+    "target_type": "Employer (Custom ATS)",
+    "pain_point": "Clean academic and leadership autofill"
+  },
+  {
+    "target_name": "Boeing",
+    "target_type": "Employer (Workday)",
+    "pain_point": "Heavy aerospace Workday applications with clearance questions"
+  },
+  {
+    "target_name": "Lockheed Martin",
+    "target_type": "Employer (BrassRing/Custom)",
+    "pain_point": "Defense contractor multi-page work history"
+  },
+  {
+    "target_name": "Northrop Grumman",
+    "target_type": "Employer (Workday)",
+    "pain_point": "Long Workday engineering forms"
+  },
+  {
+    "target_name": "JPMorgan Chase",
+    "target_type": "Employer (Oracle/Custom)",
+    "pain_point": "Banking & tech campus/lateral applications"
+  },
+  {
+    "target_name": "Goldman Sachs",
+    "target_type": "Employer (Custom ATS)",
+    "pain_point": "Multi-division finance applications"
+  },
+  {
+    "target_name": "Morgan Stanley",
+    "target_type": "Employer (Workday)",
+    "pain_point": "Repeating internship & analyst history"
+  },
+  {
+    "target_name": "Bank of America",
+    "target_type": "Employer (Workday)",
+    "pain_point": "Enterprise Workday applications"
+  },
+  {
+    "target_name": "Citi",
+    "target_type": "Employer (Workday)",
+    "pain_point": "Global Workday roles with EEO disclosures"
+  },
+  {
+    "target_name": "Salesforce",
+    "target_type": "Employer (Workday)",
+    "pain_point": "Tech/sales Workday applications"
+  },
+  {
+    "target_name": "Adobe",
+    "target_type": "Employer (Workday)",
+    "pain_point": "Design & engineering Workday portals"
+  },
+  {
+    "target_name": "NVIDIA",
+    "target_type": "Employer (Workday)",
+    "pain_point": "Competitive AI/hardware role ATS matching"
+  },
+  {
+    "target_name": "Tesla",
+    "target_type": "Employer (Custom ATS)",
+    "pain_point": "Fast multi-role engineering & ops submissions"
+  },
+  {
+    "target_name": "SpaceX",
+    "target_type": "Employer (Greenhouse)",
+    "pain_point": "High-bar technical application screening"
+  },
+  {
+    "target_name": "Intel",
+    "target_type": "Employer (Workday)",
+    "pain_point": "Long semiconductor engineering Workday forms"
+  },
+  {
+    "target_name": "Cisco",
+    "target_type": "Employer (Workday)",
+    "pain_point": "Enterprise networking & sales Workday apps"
+  },
+  {
+    "target_name": "Oracle",
+    "target_type": "Employer (Oracle Recruiting)",
+    "pain_point": "Legacy/modern multi-step Oracle career forms"
+  },
+  {
+    "target_name": "IBM",
+    "target_type": "Employer (BrassRing/Custom)",
+    "pain_point": "Corporate tech & consulting applications"
+  },
+  {
+    "target_name": "Accenture",
+    "target_type": "Employer (Workday)",
+    "pain_point": "High-volume global consulting applications"
+  },
+  {
+    "target_name": "Target",
+    "target_type": "Employer (Workday)",
+    "pain_point": "Corporate & supply chain Workday portals"
+  },
+  {
+    "target_name": "Walmart",
+    "target_type": "Employer (Workday)",
+    "pain_point": "Retail HQ & software engineering Workday forms"
+  },
+  {
+    "target_name": "Pfizer",
+    "target_type": "Employer (Workday)",
+    "pain_point": "Pharma clinical & R&D Workday portals"
+  },
+  {
+    "target_name": "Johnson & Johnson",
+    "target_type": "Employer (Workday)",
+    "pain_point": "Healthcare corporate Workday applications"
+  },
+  {
+    "target_name": "UnitedHealth Group",
+    "target_type": "Employer (Taleo/Custom)",
+    "pain_point": "Massive healthcare hiring portal"
+  },
+  {
+    "target_name": "CVS Health",
+    "target_type": "Employer (Workday)",
+    "pain_point": "Pharmacy, tech & corporate Workday apps"
+  },
+  {
+    "target_name": "Capital One",
+    "target_type": "Employer (Workday)",
+    "pain_point": "Product, data & SWE Workday forms"
+  },
+  {
+    "target_name": "Netflix Studios",
+    "target_type": "Employer (Custom ATS)",
+    "pain_point": "Creative & production role submissions"
+  }
+]
