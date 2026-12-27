@@ -1,4 +1,4 @@
-# Autofill Workday & ATS Job Applications in 1
+# Autofill Workday and ATS job applications
 
 > Stop retyping your resume on Workday, Greenhouse, Lever, and iCIMS. Autofill applications in 1 click, check ATS resume match, and track every job.
 
