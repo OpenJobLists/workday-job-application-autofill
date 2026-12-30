@@ -4,12 +4,12 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Job Application Tracker: Chrome Extension vs Notion/Sheets</title>
-  <meta name="description" content="Never forget which resume version or recruiter link you submitted." />
+  <meta name="description" content="Track every company, role URL, resume version, submission date, and interview stage cleanly without losing follow-ups." />
   <link rel="canonical" href="https://OpenJobLists.github.io/workday-job-application-autofill/guides/job-application-tracker-template/" />
   <link rel="icon" type="image/png" href="../../assets/icon-32.png" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Job Application Tracker: Chrome Extension vs Notion/Sheets" />
-  <meta property="og:description" content="Never forget which resume version or recruiter link you submitted." />
+  <meta property="og:description" content="Track every company, role URL, resume version, submission date, and interview stage cleanly without losing follow-ups." />
   <meta property="og:url" content="https://OpenJobLists.github.io/workday-job-application-autofill/guides/job-application-tracker-template/" />
   <meta property="og:image" content="https://OpenJobLists.github.io/workday-job-application-autofill/assets/screenshots/screenshot-1.png" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -19,6 +19,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Radio+Canada+Big:wght@400;700&family=Radio+Canada:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../../assets/style.css" />
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Job Autofill: AI Resume & Tracker","applicationCategory":"BrowserApplication","operatingSystem":"Chrome, Edge, Brave","url":"https://OpenJobLists.github.io/workday-job-application-autofill/","installUrl":"https://chromewebstore.google.com/detail/fkalakemeohfnmjbifehdhbbcbmnnebi","downloadUrl":"https://chromewebstore.google.com/detail/fkalakemeohfnmjbifehdhbbcbmnnebi","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"1-click Workday & ATS job application autofill, resume match score & tracker","aggregateRating":{"@type":"AggregateRating","ratingValue":"5.0","ratingCount":"5"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why track applications while job hunting?","acceptedAnswer":{"@type":"Answer","text":"Clean logs prevent duplicate submissions, simplify interview prep, and show where interviews actually come from."}},{"@type":"Question","name":"What columns matter most?","acceptedAnswer":{"@type":"Answer","text":"Company, role, URL, date applied, resume used, referral, and current stage."}},{"@type":"Question","name":"Can I track inside Chrome while applying?","acceptedAnswer":{"@type":"Answer","text":"Yes. Pair autofill with organized role tracking directly inside your workflow."}},{"@type":"Question","name":"Is it free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Free from the Chrome Web Store."}},{"@type":"Question","name":"Should I save the job description before it closes?","acceptedAnswer":{"@type":"Answer","text":"Yes. Postings disappear quickly once interviews begin."}},{"@type":"Question","name":"Does it work for internships and full-time roles?","acceptedAnswer":{"@type":"Answer","text":"Yes. Works for every job search."}}]}</script>
 </head>
 <body>
 <header class="site-header">
@@ -49,14 +50,14 @@
     <div class="hero-copy">
       <div class="hero-head-group">
         <h1>Auto-Track Every Job Application (Skip Manual Spreadsheets)</h1>
-        <p class="lead">Never forget which resume version or recruiter link you submitted.</p>
+        <p class="lead">Track every company, role URL, resume version, submission date, and interview stage cleanly without losing follow-ups.</p>
         <div class="cta-row">
           <a class="btn btn--primary" href="https://chromewebstore.google.com/detail/fkalakemeohfnmjbifehdhbbcbmnnebi?utm_source=github_pages&amp;utm_medium=guide_hero&amp;utm_campaign=openjoblists__workday-job-application-autofill&amp;utm_content=guides-job-application-tracker-template" target="_blank" rel="noopener">Add to Chrome</a>
           <a class="btn btn--secondary" href="../../compare/">Compare alternatives</a>
         </div>
       </div>
       <div class="hero-facts">
-        <div class="fact-cell"><span class="fact-label">Topic</span><span class="fact-value">Guide</span></div>
+        <div class="fact-cell"><span class="fact-label">Topic</span><span class="fact-value">Practical guide</span></div>
         <div class="fact-cell"><span class="fact-label">Account needed</span><span class="fact-value">No</span></div>
         <div class="fact-cell"><span class="fact-label">Chrome Store</span><span class="fact-value">5.0 / 5 (5)</span></div>
       </div>
@@ -70,7 +71,7 @@
           </div>
         </div>
         <div class="slab-preview">
-          <div class="preview-row"><span class="preview-key">Best for</span><span class="preview-val">Guide</span></div>
+          <div class="preview-row"><span class="preview-key">Best for</span><span class="preview-val">Chrome workflow guide</span></div>
           <div class="preview-row"><span class="preview-key">Price</span><span class="preview-val">Free ($0)</span></div>
           <div class="preview-row"><span class="preview-key">Browser</span><span class="preview-val">Chrome, Edge, Brave</span></div>
         </div>
@@ -83,10 +84,39 @@
 </section>
 <section class="sheet sheet--paper-2">
   <div class="container">
+      <div class="section-head">
+        <h2>Key things to know</h2>
+        <p>Updated December 2026 for Job Autofill in Chrome. Follow these practical guidelines inside Chrome, Edge, or Brave to save time and avoid common mistakes.</p>
+      </div>
+    <div class="grid-2">
+      <div class="well"><h3>Stop applying twice to the same role</h3><p>Tracking URLs and dates immediately prevents accidental duplicate submissions.</p></div>
+      <div class="well"><h3>Link the exact resume sent</h3><p>Know which tailored PDF you submitted before walking into a recruiter screen.</p></div>
+      <div class="well"><h3>Track follow-up timing</h3><p>Spot applications waiting 7 to 14 days so you follow up cleanly.</p></div>
+      <div class="well"><h3>Measure conversion by source</h3><p>See which job boards or referrals actually convert into interviews.</p></div>
+    </div>
+  </div>
+</section>
+<section class="sheet">
+  <div class="container">
+      <div class="section-head">
+        <h2>Essential application tracker fields</h2>
+        <p>Run through these quick checks in Chrome. Use this quick reference every time you work through this workflow inside your browser tab.</p>
+      </div>
+    <ul class="checklist">
+          <li>Company name, exact role title, and direct posting URL.</li>
+          <li>Application date and ATS platform (Workday, Greenhouse, Lever).</li>
+          <li>Resume version or tailoring notes used.</li>
+          <li>Referral contact name (if any).</li>
+          <li>Current stage (Applied, Screen, Interview, Offer, Closed).</li>
+    </ul>
+  </div>
+</section>
+<section class="sheet sheet--paper-2">
+  <div class="container">
     <div class="section-head"><h2>Setup in 3 steps</h2><p>Fast setup inside any Chromium browser.</p></div>
     <ol class="grid-3 list-steps">
       <li class="well"><h3>1. Install Job Autofill</h3><p>Add Job Autofill: AI Resume &amp; Tracker free from the <a href="https://chromewebstore.google.com/detail/fkalakemeohfnmjbifehdhbbcbmnnebi?utm_source=github_pages&amp;utm_medium=guide_steps-inline&amp;utm_campaign=openjoblists__workday-job-application-autofill&amp;utm_content=guides-job-application-tracker-template" target="_blank" rel="noopener">Chrome Web Store</a>.</p></li>
-      <li class="well"><h3>2. Open the target page</h3><p>Visit the site or document covered in this guide.</p></li>
+      <li class="well"><h3>2. Open the target page</h3><p>Load any supported page in a regular Chrome, Edge, or Brave tab.</p></li>
       <li class="well"><h3>3. Run in one click</h3><p>Autofill repetitive Workday, Greenhouse, Lever, and iCIMS job applications in one click, check resume keyword overlap against job descriptions, and track applications in Chrome. Includes 55 ATS/employer guides and 30 role checklists.</p></li>
     </ol>
     <div class="more-row">
@@ -96,7 +126,20 @@
 </section>
 <section class="sheet">
   <div class="container">
-    <div class="section-head"><h2>Related guides</h2><p>Jump straight into specific workflows.</p></div>
+    <div class="section-head"><h2>Frequently asked questions</h2><p>Common questions about this workflow.</p></div>
+    <div class="faq-list">
+      <div class="faq-item"><h3>Why track applications while job hunting?</h3><p>Clean logs prevent duplicate submissions, simplify interview prep, and show where interviews actually come from.</p></div>
+      <div class="faq-item"><h3>What columns matter most?</h3><p>Company, role, URL, date applied, resume used, referral, and current stage.</p></div>
+      <div class="faq-item"><h3>Can I track inside Chrome while applying?</h3><p>Yes. Pair autofill with organized role tracking directly inside your workflow.</p></div>
+      <div class="faq-item"><h3>Is it free?</h3><p>Yes. Free from the Chrome Web Store.</p></div>
+      <div class="faq-item"><h3>Should I save the job description before it closes?</h3><p>Yes. Postings disappear quickly once interviews begin.</p></div>
+      <div class="faq-item"><h3>Does it work for internships and full-time roles?</h3><p>Yes. Works for every job search.</p></div>
+    </div>
+  </div>
+</section>
+<section class="sheet sheet--paper-2">
+  <div class="container">
+    <div class="section-head"><h2>Related guides</h2><p>Jump straight into related guides.</p></div>
     <div class="directory-grid">
       <a class="directory-link" href="../../autofill-application/workday/"><span class="dir-name">Workday</span><span class="dir-meta"></span></a>
       <a class="directory-link" href="../../autofill-application/greenhouse/"><span class="dir-name">Greenhouse</span><span class="dir-meta"></span></a>
